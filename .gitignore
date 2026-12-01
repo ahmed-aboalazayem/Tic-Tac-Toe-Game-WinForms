@@ -1,0 +1,26 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build Results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio Cache
+*.cache
+*.pdb
+*.ilk
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db
+desktop.ini
