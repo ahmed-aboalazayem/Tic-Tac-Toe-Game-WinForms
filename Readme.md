@@ -2,19 +2,30 @@
 
 A two-player Tic-Tac-Toe game built with **C# and Windows Forms (.NET Framework 4.8)**, featuring a custom-designed interface, interactive gameplay, automatic winner detection, and game reset functionality.
 
+---
+
 ## 📸 Screenshots
 
-### Game Interface
+### 🕹️ Game Interface
 
-\<p align="center">
-&#x20; \<img src="Game-Screenshots/Startup_Screen.png" width="85%" alt="Tic Tac Toe - Startup Screen"/>
-&#x20; \<br/>
-&#x20; \<em>Initial game screen with Player 1 ready to start.\</em>
-\</p>
+![Startup Screen](Game-Screenshots/Startup_Screen.png)
 
-### Gameplay & Game States
+_Initial game screen with Player 1 ready to start._
 
-\<table> \<tr> \<td align="center"> \<img src="Game-Screenshots/After_Reset_Game.png" width="100%" alt="After Reset Game"/> \<br/> \<b>After Reset\</b> \<br/> \<sub>Board cleared and Player 1's turn restored.\</sub> \</td> \<td align="center"> \<img src="Game-Screenshots/Player_Win.png" width="100%" alt="Player Wins"/> \<br/> \<b>Player Wins\</b> \<br/> \<sub>Winning combination highlighted in green.\</sub> \</td> \</tr> \<tr> \<td align="center" colspan="2"> \<img src="Game-Screenshots/After_Win_Disable_Buttons.png" width="85%" alt="Game Over - Buttons Disabled"/> \<br/> \<b>Game Over\</b> \<br/> \<sub>Winning result displayed and gameplay buttons disabled.\</sub> \</td> \</tr> \</table>
+### 🎯 Gameplay & Game States
+
+|                      After Reset                      |                   Player Wins                   |
+| :---------------------------------------------------: | :---------------------------------------------: |
+| ![After Reset](Game-Screenshots/After_Reset_Game.png) | ![Player Wins](Game-Screenshots/Player_Win.png) |
+|     _Board cleared and Player 1's turn restored._     |   _Winning combination highlighted in green._   |
+
+### 🏆 Game Over
+
+![Game Over](Game-Screenshots/After_Win_Disable_Buttons.png)
+
+_Winning result displayed and gameplay buttons disabled._
+
+---
 
 ## ✨ Features
 
@@ -30,11 +41,11 @@ A two-player Tic-Tac-Toe game built with **C# and Windows Forms (.NET Framework 
 
 ## 🛠️ Technologies Used
 
-- **C#**
-- **Windows Forms (WinForms)**
-- **.NET Framework 4.8**
-- **Visual Studio**
-- **GDI+ (System.Drawing)**
+- C#
+- Windows Forms (WinForms)
+- .NET Framework 4.8
+- Visual Studio
+- GDI+ (System.Drawing)
 
 ## 🎯 Game Rules
 
@@ -112,6 +123,6 @@ GitHub: [@ahmed-aboalazayem](https://github.com/ahmed-aboalazayem)
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with C# and Windows Forms ❤️\</b>
-\</p>
+<p align="center">
+  Built with C# and Windows Forms ❤️
+</p>
